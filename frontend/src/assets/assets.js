@@ -122,7 +122,7 @@ export const food_list = [
         name: "Masala Tea",
         image: food_1,
         price: 60,
-        description: "Tea is a popular drink made from the leaves and buds of a plant called Camellia sinensis, which grows in tropical and subtropical regions.",
+        description: "Food provides essential nutrients for overall health and well-being",
         category: "Tea"
     },
     {
@@ -130,21 +130,21 @@ export const food_list = [
         name: "Tea",
         image: food_2,
         price: 40,
-        description: "Tea is a popular drink made from the leaves and buds of a plant called Camellia sinensis, which grows in tropical and subtropical regions.",
+        description: "Food provides essential nutrients for overall health and well-being",
         category: "Tea"
     }, {
         _id: "3",
         name: "Kulhad Tea",
         image: food_3,
         price: 65,
-        description: "Tea is a popular drink made from the leaves and buds of a plant called Camellia sinensis, which grows in tropical and subtropical regions.",
+        description: "Food provides essential nutrients for overall health and well-being",
         category: "Tea"
     }, {
         _id: "4",
-        name: " Black Tea",
+        name: "High Masala Tea",
         image: food_4,
         price: 100,
-        description: "Tea is a popular drink made from the leaves and buds of a plant called Camellia sinensis, which grows in tropical and subtropical regions.",
+        description: "Food provides essential nutrients for overall health and well-being",
         category: "Tea"
     }, {
         _id: "5",

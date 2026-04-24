@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="footer-content">
         <div className="footer-content-left">
           <img src={assets.logo} width="200px" height="200px" alt='' />
-          <p>Food delivery is a courier service in which a restaurant, store, or independent food-delivery company delivers food to a customer.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo sed animi quasi, reiciendis modi corrupti ipsum laboriosam maxime deserunt dolorum illo ullam, labore, omnis reprehenderit vero veniam itaque quibusdam quis.</p>
           <div className="footer-social-icons">
             <img src={assets.facebook_icon} alt="" />
             <img src={assets.twitter_icon} alt="" link=""/>
